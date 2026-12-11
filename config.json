@@ -1,0 +1,137 @@
+{
+  "code": "HANYOUNG-YEOSU",
+  "title": "SMASH HANYOUNG YEOSU",
+  "school": "한영대",
+  "fullName": "한영대학교",
+  "campusName": "한영대학교",
+  "tagline": "한영대를 부셔 (시험기간 스트레스 해소)",
+  "description": "한영대학교를 3D로 부수고 지구 중심까지 파 내려가는 스트레스 해소 게임",
+  "ogAlt": "폭탄이 터지며 무너지는 한영대학교 3D 화면과 SMASH HANYOUNG YEOSU 제목",
+  "url": "https://smash-univ.app/SMASH-HANYOUNG-YEOSU/",
+  "antipode": "우루과이 앞바다(남대서양)",
+  "osm": {
+    "type": "circle",
+    "center": "34.7540,127.7147,220",
+    "all": true
+  },
+  "styles": {},
+  "supportKakao": "https://qr.kakaopay.com/FKcOJKyOy1f405462",
+  "supportToss": "supertoss://send?amount=1000&bank=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC&accountNo=100123297463&origin=qr",
+  "hub": "https://smash-univ.app/",
+  "kakaoKey": "ff20552a5a51bc1fe0e0ecdecd217f35",
+  "goatcounter": "https://sassafras.goatcounter.com/count",
+  "supabaseUrl": "https://smash-rank.smash-rank.workers.dev",
+  "supabaseKey": "sb_publishable_9RcuLHwCWIpdzjqDvXMtIA_kicFhQ8g",
+  "exclude": [
+    {
+      "id": "way/1357691425",
+      "n": "312",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "id": "way/1357691427",
+      "n": "313",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "id": "way/1357691423",
+      "n": "310",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "id": "way/1357691422",
+      "n": "309",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "id": "way/1357691424",
+      "n": "311",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "id": "way/1356870383",
+      "n": "105",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "id": "way/1357819248",
+      "n": "",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "id": "way/1357819251",
+      "n": "",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "id": "way/1357819265",
+      "n": "",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "id": "way/1357819266",
+      "n": "",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "id": "way/1357819252",
+      "n": "",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "id": "way/1357819250",
+      "n": "",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "id": "way/1357819254",
+      "n": "",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "id": "way/1357819253",
+      "n": "",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "at": [
+        34.7551984,
+        127.7164884
+      ],
+      "n": "",
+      "why": "학교 건물 아님 — 북쪽 아파트와 주택"
+    },
+    {
+      "at": [
+        34.7532438,
+        127.7157095
+      ],
+      "n": "",
+      "why": "항공사진에 없음 — 항공사진에 건물 없음"
+    },
+    {
+      "at": [
+        34.7537864,
+        127.7139579
+      ],
+      "n": "",
+      "why": "항공사진에 없음 — 항공사진에 건물 없음"
+    },
+    {
+      "at": [
+        34.7540883,
+        127.715839
+      ],
+      "n": "",
+      "why": "항공사진에 없음 — 항공사진에 건물 없음"
+    },
+    {
+      "at": [
+        34.753867,
+        127.7152719
+      ],
+      "n": "",
+      "why": "항공사진에 없음 — 항공사진에 건물 없음"
+    }
+  ]
+}
